@@ -1,0 +1,54 @@
+body, h1, p, div, input, button, header, footer, main {
+    text-align: center;
+}
+
+img { 
+    width: 150px;
+    display:block;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0px;
+}
+
+header {
+    background-color: #ff0000;
+    padding: 20px;
+}
+
+footer {
+    background-color: #ff0000;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    padding: 20px;
+}
+
+main {
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+input {
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 20px;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #a60303;
+    color: rgb(255, 255, 255);
+}
+div {
+    font-size: 40px;
+    color: #000000;
+}
